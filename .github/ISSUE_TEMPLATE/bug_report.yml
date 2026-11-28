@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a non-security community bug
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "Browser/OS/version; do not include server addresses or credentials"
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: I have not included credentials, real player data, private server addresses or unredacted logs/screenshots
+          required: true
+        - label: This is not a security vulnerability (security reports must use SECURITY.md)
+          required: true

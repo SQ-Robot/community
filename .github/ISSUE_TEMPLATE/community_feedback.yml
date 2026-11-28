@@ -1,0 +1,34 @@
+name: Community feedback
+description: Share non-security feedback about the community project
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Feedback type
+      options:
+        - Documentation
+        - Community process
+        - Public roadmap
+        - Accessibility or usability
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who is affected and how?
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: I have not included credentials, real player data, private server addresses or unredacted logs/screenshots
+          required: true
