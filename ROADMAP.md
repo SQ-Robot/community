@@ -1,28 +1,39 @@
-# Public Roadmap
+# Public Roadmap / 公开路线图
 
-This roadmap is directional, not a release commitment. Dates and production
-availability are not promised.
+本路线图是方向性说明，不是发布日期承诺。阶段顺序不代表固定日期；实际发布以测试与验收结果为准。
 
-## Now
+| 阶段 | 建设方向 | 当前状态 |
+| --- | --- | --- |
+| **Foundation / 基础设施** | 工程协作、公开文档、测试与审核机制 | 持续建设 |
+| **Community Services / 社区服务** | 玩家服务、社区指令、机器人能力与多端适配 | 进行中 |
+| **Safety Governance / 安全治理** | 风险识别、证据与审计、故障恢复与一致性 | 隔离验证中 |
+| **Identity & Organization / 身份与组织** | 统一账户、社区组织与成员管理 | 规划中 |
+| **Community Operations / 社区运营** | 积分、成就、荣誉、商店与运营工具 | 规划中 |
+| **Community Ecosystem / 开放生态** | 品牌门户、开放协作与长期社区发展 | 规划中 |
 
-- Establish community governance, code of conduct and security reporting.
-- Publish contribution and feedback processes.
-- Bootstrap public documentation and issue templates.
+<img src="https://raw.githubusercontent.com/SQ-Robot/.github/main/assets/brand/roadmap.svg" alt="SQ Robot roadmap" width="100%">
 
-## Next
+## Now / 当前
 
-- Grow reviewed community documentation and contributor onboarding.
-- Make public project status and release notes easier to follow.
-- Improve feedback triage and public issue hygiene.
+- 持续完善玩家服务与社区指令基础组件。
+- 推进统一接入适配层，为后续机器人/网站接入准备稳定接口。
+- 维护公开文档、贡献流程与安全问题反馈渠道。
 
-## Later
+## Next / 下一步
 
-- Explore public, privacy-preserving community features with maintainers.
-- Publish stable release records only after independent acceptance and owner
-  approval.
+- 在测试与审核通过后推进实际接入，不将适配层开发描述为机器人已上线。
+- 继续完善社区贡献者的任务边界、测试与验收记录。
+- 改进公开状态说明与发布记录。
 
-## Out of scope for this public repository
+## Later / 后续
 
-- Production backend, anti-cheat implementation, thresholds or punishment logic.
-- Credentials, private server infrastructure, player data or unredacted logs.
-- Automatic enforcement or deployment.
+- 按阶段探索账户、组织、积分、成就与社区运营能力。
+- 仅在独立验收和负责人批准后发布稳定版本记录。
+
+## Out of scope / 不在本公开仓库范围
+
+- 生产后端、反作弊实现、阈值或处罚逻辑。
+- 凭据、私有服务器基础设施、玩家数据或未脱敏日志。
+- 自动执行、生产部署或 Release。
+
+[返回 Community 主页](README.md) · [加入我们](JOIN_US.md)

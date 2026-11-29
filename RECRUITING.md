@@ -1,33 +1,18 @@
-# Volunteer Recruitment
+# Volunteer Recruitment / 志愿者招募
 
-SQ Robot is a non-commercial community project. We welcome people who want to
-help Squad server operators and players with careful, privacy-respecting tools
-and clear documentation.
+完整的招募说明、岗位、条件与申请方式已迁移至 [JOIN_US.md](JOIN_US.md)。
 
-## Open volunteer tracks
+## 快速入口
 
-- **Backend** — Python APIs, data reliability, tests, observability.
-- **Frontend** — public pages, dashboards, accessibility, usability.
-- **QA** — reproducible test plans, independent verification, regression notes.
-- **Docs** — contributor guides, public documentation, translations.
-- **Community** — issue triage, feedback summaries, moderation support.
+- [查看招募详情](JOIN_US.md)
+- [提交参与意向](https://github.com/SQ-Robot/community/issues/new?template=volunteer_interest.yml)
 
-## What we expect
+## 仍然有效的规则
 
-- Read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [CONTRIBUTING.md](CONTRIBUTING.md)
-  and [SECURITY.md](SECURITY.md).
-- Use synthetic data only. Never post credentials, real player data, private
-  server addresses or unredacted logs.
-- Work from a fork or an explicitly assigned branch; do not merge your own PR.
-- Report commands, exit codes and pass/fail/skip counts with every change.
-- Do not claim CI passed when it did not.
+- 公益项目，无薪志愿者协作，不设强制工作时间。
+- 使用合成数据；不要提交凭据、真实玩家数据、私有服务器地址或未脱敏日志。
+- 代码贡献需经过 Pull Request 审核与测试验收。
+- 申请不会自动批准，也不会自动邀请进入私有仓库。
+- 项目实行最小权限原则；任务分配或仓库邀请不等于组织 Owner 角色，也不授予生产或反作弊访问权限。
 
-## How to apply
-
-Open a **Volunteer interest** issue with the template. Include the track you are
-interested in, your GitHub handle, relevant experience and weekly availability.
-Do not include passwords, email addresses, player identifiers or server details.
-
-Selection and access are controlled by the owner. A repository invite or issue
-assignment is not an Organization Owner role and does not grant production or
-anti-cheat access. Access can be limited or revoked.
+[返回 Community 主页](README.md)
