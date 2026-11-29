@@ -3,41 +3,61 @@ description: Apply for a community volunteer track
 title: "[Volunteer] "
 labels: ["volunteer"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your interest in SQ Robot. This is a non-commercial volunteer project.
+        Please provide only public information. Do not include phone numbers, QQ numbers,
+        identity numbers, home addresses, passwords, tokens or private server details.
   - type: input
     id: github
     attributes:
       label: GitHub handle
-      description: Public handle only; do not include email or real name
+      description: Public handle only; do not include email, real name or private contact details
     validations:
       required: true
   - type: dropdown
     id: track
     attributes:
-      label: Track
+      label: Preferred track
       options:
-        - Backend
-        - Frontend
-        - QA
-        - Docs
-        - Community
+        - Python 后端开发 / Backend
+        - Web 前端开发 / Frontend
+        - 软件测试 / QA
+        - UI/UX 设计 / Design
+        - 技术文档 / Documentation
     validations:
       required: true
   - type: textarea
     id: experience
     attributes:
       label: Relevant experience
+      description: A short self-description of your technical experience
     validations:
       required: true
+  - type: textarea
+    id: projects
+    attributes:
+      label: Optional project experience
+      description: Public links or short descriptions only; no private employer or client data
+  - type: textarea
+    id: desired
+    attributes:
+      label: What would you like to work on?
+      description: The kind of tasks or modules you are interested in
   - type: input
     id: availability
     attributes:
-      label: Weekly availability
+      label: Weekly availability (optional)
+      description: Approximate time you can contribute; no fixed-hours requirement
   - type: checkboxes
     id: safety
     attributes:
-      label: Safety
+      label: Safety and expectations
       options:
-        - label: I will use synthetic data and will not post credentials, player data, private server addresses or unredacted logs
+        - label: I will use synthetic data and will not post credentials, real player data, private server addresses or unredacted logs
+          required: true
+        - label: I understand this is an unpaid volunteer project and does not promise salary, certificates or internships
           required: true
         - label: I understand that an issue assignment or repository invite is not an Organization Owner role and does not grant production or anti-cheat access
           required: true
